@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nunify": {
+      "type": "http",
+      "url": "https://app.nunify.com/mcp"
+    }
+  }
+}

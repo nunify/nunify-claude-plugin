@@ -1,0 +1,19 @@
+{
+  "description": "Ask before a Nunify action that deletes data or reaches attendees.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__(plugin_nunify_nunify|[Nn]unify)__(delete_.*|publish_.*|close_.*|remove_site_.*|remove_custom_form_section_field|activate_mailer|ban_attendee|archive_flow|unpublish_flow)$",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/confirm.sh\" always" }
+        ]
+      },
+      {
+        "matcher": "mcp__(plugin_nunify_nunify|[Nn]unify)__(create_notification|create_poll|create_survey|update_mailer)$",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/confirm.sh\" if-live" }
+        ]
+      }
+    ]
+  }
+}

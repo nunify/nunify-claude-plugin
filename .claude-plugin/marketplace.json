@@ -1,0 +1,12 @@
+{
+  "name": "nunify",
+  "owner": { "name": "Nunify" },
+  "metadata": { "description": "Claude plugins for running events on Nunify." },
+  "plugins": [
+    {
+      "name": "nunify",
+      "source": "./plugins/nunify",
+      "description": "Plan, build, check and report on Nunify events from Claude."
+    }
+  ]
+}
