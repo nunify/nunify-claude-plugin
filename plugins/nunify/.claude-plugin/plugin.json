@@ -4,6 +4,7 @@
   "description": "Plan, build, check and report on Nunify events from Claude: event setup, agenda import, attendee communications, a pre-launch audit and post-event reports.",
   "author": { "name": "Nunify" },
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://nunify.com",
   "keywords": ["events", "nunify", "agenda", "registration"]
 }
