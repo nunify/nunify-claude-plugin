@@ -5,6 +5,7 @@
   "author": { "name": "Nunify" },
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "homepage": "https://nunify.com",
+  "homepage": "https://www.nunify.com",
+  "privacyPolicyUrl": "https://www.nunify.com/legal/privacy",
   "keywords": ["events", "nunify", "agenda", "registration"]
 }

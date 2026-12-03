@@ -20,7 +20,7 @@ You can also just ask in plain words, such as "is Summit 2027 ready to launch?".
 
 ## Data
 
-The plugin sends data to one place: your Nunify account at `https://app.nunify.com/mcp`. Claude sends the tool calls needed for what you ask, such as the event id and the sessions to create, and receives your event data back. Nunify handles that data under its privacy policy.
+The plugin sends data to one place: your Nunify account at `https://app.nunify.com/mcp`. Claude sends the tool calls needed for what you ask, such as the event id and the sessions to create, and receives your event data back. Nunify handles that data under its [privacy policy](https://www.nunify.com/legal/privacy).
 
 The confirmation hook is a small shell script that runs on your computer. It reads the pending tool call to decide whether to ask you first, and sends nothing anywhere.
 
