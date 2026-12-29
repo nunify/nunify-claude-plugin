@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "nunify",
+  "name": "app-69eb08bd43c88191b93c480abe9875aa",
   "version": "0.2.0",
   "description": "Plan, build, check and report on Nunify events: event setup, agenda import, registration and ticketing, the event site, attendee communications, a pre-launch audit and post-event reports.",
   "author": {
