@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nunify",
+  "version": "0.2.0",
+  "description": "Plan, build, check and report on Nunify events: event setup, agenda import, registration and ticketing, the event site, attendee communications, a pre-launch audit and post-event reports.",
+  "author": {
+    "name": "Nunify",
+    "url": "https://www.nunify.com"
+  },
+  "homepage": "https://www.nunify.com",
+  "repository": "https://github.com/nunify/nunify-claude-plugin",
+  "license": "MIT",
+  "keywords": ["events", "nunify", "agenda", "registration"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Nunify",
+        "shortDescription": "Plan, build, check and report on your events",
+        "longDescription": "Run your Nunify events in plain words. Create an event from a brief, load an agenda from a spreadsheet or PDF, set up tickets and the registration form, build the event site, draft and send emails and notifications, check an event before launch, and write the report afterwards. Anything that deletes data or reaches attendees is confirmed with you first.",
+        "developerName": "Nunify",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://www.nunify.com",
+        "privacyPolicyURL": "https://www.nunify.com/legal/privacy",
+        "termsOfServiceURL": "https://www.nunify.com/legal/terms",
+        "defaultPrompt": [
+          "Use Nunify to check whether my event is ready to launch.",
+          "Use Nunify to load this agenda into my event.",
+          "Use Nunify to write a report on how my event went."
+        ],
+        "brandColor": "#7436D9",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

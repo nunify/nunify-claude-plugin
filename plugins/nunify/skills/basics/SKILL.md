@@ -9,7 +9,7 @@ description: How Nunify is organised and the rules for using its tools safely. U
 
 - **Team**: the group an organiser works in. Events belong to a team. A person can be in several teams.
 - **Event**: one conference, meetup or webinar. Almost every tool acts on one event.
-- **Author**: the person signed in to Nunify through Claude. They build and manage events.
+- **Author**: the person signed in to Nunify in this conversation. They build and manage events.
 - **Attendee**: a person registered for one event. Speakers, moderators and exhibitor staff are attendees placed in groups.
 - **Group**: a segment of attendees, used to target sessions, emails and notifications.
 - **Location**: a room, hall or stage inside the event. Sessions, exhibitors and check-ins use locations.
