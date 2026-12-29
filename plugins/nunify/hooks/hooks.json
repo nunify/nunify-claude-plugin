@@ -3,15 +3,29 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "mcp__(plugin_nunify_nunify|[Nn]unify)__(delete_.*|publish_.*|close_.*|remove_site_.*|remove_custom_form_section_field|activate_mailer|ban_attendee|archive_flow|unpublish_flow)$",
+        "matcher": "mcp__.*__(activate_mailer|archive_flow|ban_attendee|close_custom_form|close_poll|close_survey|delete_additional_user_field|delete_addon|delete_album|delete_attendee|delete_connect_group|delete_coupon_code|delete_currency|delete_custom_form|delete_custom_form_field|delete_custom_form_section|delete_exhibitor|delete_exhibitor_category|delete_group|delete_info_content|delete_interest|delete_location|delete_mailer|delete_notification|delete_poll|delete_question|delete_service|delete_session|delete_session_category|delete_site_page|delete_sponsor|delete_sponsor_category|delete_survey|delete_ticket_type|delete_track|publish_custom_form|publish_draft_notification|publish_flow|publish_poll|publish_survey|remove_custom_form_section_field|remove_site_block|remove_site_section|unpublish_flow)$",
         "hooks": [
-          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/confirm.sh\" always" }
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/scripts/confirm.mjs",
+              "always"
+            ]
+          }
         ]
       },
       {
-        "matcher": "mcp__(plugin_nunify_nunify|[Nn]unify)__(create_notification|create_poll|create_survey|update_mailer)$",
+        "matcher": "mcp__.*__(create_notification|create_poll|create_survey|update_mailer)$",
         "hooks": [
-          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/confirm.sh\" if-live" }
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/scripts/confirm.mjs",
+              "if-live"
+            ]
+          }
         ]
       }
     ]

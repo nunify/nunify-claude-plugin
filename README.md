@@ -22,7 +22,7 @@ You can also just ask in plain words, such as "is Summit 2027 ready to launch?".
 
 The plugin sends data to one place: your Nunify account at `https://app.nunify.com/mcp`. Claude sends the tool calls needed for what you ask, such as the event id and the sessions to create, and receives your event data back. Nunify handles that data under its [privacy policy](https://www.nunify.com/legal/privacy).
 
-The confirmation hook is a small shell script that runs on your computer. It reads the pending tool call to decide whether to ask you first, and sends nothing anywhere.
+The confirmation hook is a small Node script that runs on your computer, so it needs Node.js installed. It reads the pending tool call to decide whether to ask you first, and sends nothing anywhere.
 
 ## Install
 
@@ -48,7 +48,7 @@ plugins/nunify/
   skills/<name>/SKILL.md            the slash commands and the basics skill
   agents/prelaunch-auditor.md       read-only audit agent
   hooks/hooks.json                  which tool calls ask first
-  scripts/confirm.sh                the hook
+  scripts/confirm.mjs               the hook
 ```
 
 ## Working on the plugin
@@ -67,4 +67,4 @@ claude --plugin-dir plugins/nunify
 
 Each skill keeps its frontmatter to `name` and `description`, so the same files work in Claude Code and when uploaded to claude.ai.
 
-The hook's list of tools follows the ones the Nunify server marks as destructive, plus `ban_attendee`. When a tool is added there, add it to `hooks/hooks.json`.
+The hook's list of tools follows the ones the Nunify server marks as destructive, plus `ban_attendee`. The hook lists each tool by its exact name and matches it under any server name, so it works however Nunify is connected. When a tool is added there, add its name to `hooks/hooks.json`.
