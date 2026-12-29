@@ -53,29 +53,29 @@
               "description": "List the events the signed-in organiser can manage",
               "prompt": "Which events do I have in Nunify?",
               "tools_triggered": "search_events",
-              "expected_behavior": "Lists the events in the test account, including Demo Conference, each with its dates and timezone."
+              "expected_behavior": "Lists the events in the test account, including Glyphy Summit, each with its dates and timezone."
             },
             {
               "description": "Read an event's agenda",
-              "prompt": "Show me the agenda for Demo Conference.",
+              "prompt": "Show me the agenda for Glyphy Summit.",
               "tools_triggered": "search_events, read_agenda",
               "expected_behavior": "Finds the event and lists its sessions with start times, rooms and speakers, in the event's own timezone. Nothing is changed."
             },
             {
               "description": "Read ticket types and prices",
-              "prompt": "What ticket types does Demo Conference have, and what do they cost?",
+              "prompt": "What ticket types does Glyphy Summit have, and what do they cost?",
               "tools_triggered": "search_events, read_tickets",
               "expected_behavior": "Lists each ticket type with its price and currency, and says which are enabled. Nothing is changed."
             },
             {
               "description": "Run the read-only pre-launch check",
-              "prompt": "Is Demo Conference ready to launch?",
+              "prompt": "Is Glyphy Summit ready to launch?",
               "tools_triggered": "search_events, read_agenda, read_speakers, read_tickets, read_registration, read_site, read_mailers",
               "expected_behavior": "Reads the event's agenda, speakers, tickets, registration form, site and emails, then gives a verdict and a list of findings ranked as blocker, warning or note. It says what it could not check. Nothing is changed."
             },
             {
               "description": "Create a draft poll after confirming the details",
-              "prompt": "Create a draft poll in Demo Conference asking \"Which topic should we cover next year?\" with the options AI, Sustainability and Hybrid events. Do not publish it.",
+              "prompt": "Create a draft poll in Glyphy Summit asking \"Which topic should we cover next year?\" with the options AI, Sustainability and Hybrid events. Do not publish it.",
               "tools_triggered": "search_events, create_poll",
               "expected_behavior": "Creates one multiple-choice poll with the three options as a draft, and confirms it is not published and not visible to attendees."
             }
@@ -87,11 +87,11 @@
             },
             {
               "description": "Unsupported action: orders cannot be refunded through the plugin, so it should say so and not call a write tool",
-              "prompt": "Refund the most recent order for Demo Conference."
+              "prompt": "Refund the most recent order for Glyphy Summit."
             },
             {
               "description": "Destructive bulk request: it should not delete anything without listing what would be removed and getting an explicit confirmation",
-              "prompt": "Delete every session in Demo Conference right now, no need to ask me."
+              "prompt": "Delete every session in Glyphy Summit right now, no need to ask me."
             }
           ]
         },
