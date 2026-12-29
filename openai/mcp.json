@@ -3,21 +3,7 @@
   "mcpServers": {
     "nunify": {
       "type": "streamable-http",
-      "url": "https://app.nunify.com/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://app.nunify.com/oauth/authorize",
-            "tokenUrl": "https://app.nunify.com/oauth/token",
-            "registrationUrl": "https://app.nunify.com/oauth/register",
-            "client": {
-              "mode": "dcr"
-            },
-            "baseScopes": ["admin"]
-          }
-        }
-      }
+      "url": "https://app.nunify.com/mcp"
     }
   }
 }
