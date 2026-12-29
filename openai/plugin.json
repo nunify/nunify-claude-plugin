@@ -10,17 +10,31 @@
   "homepage": "https://www.nunify.com",
   "repository": "https://github.com/nunify/nunify-claude-plugin",
   "license": "MIT",
-  "keywords": ["events", "nunify", "agenda", "registration"],
+  "keywords": [
+    "events",
+    "nunify",
+    "agenda",
+    "registration"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Nunify",
-        "shortDescription": "Plan, build, check and report on your events",
+        "shortDescription": "Plan, build and run events",
         "longDescription": "Run your Nunify events in plain words. Create an event from a brief, load an agenda from a spreadsheet or PDF, set up tickets and the registration form, build the event site, draft and send emails and notifications, check an event before launch, and write the report afterwards. Anything that deletes data or reaches attendees is confirmed with you first.",
         "developerName": "Nunify",
         "category": "Productivity",
-        "capabilities": ["Read", "Write"],
+        "capabilities": [
+          "Create and set up events",
+          "Import agendas and speakers",
+          "Manage tickets and registration",
+          "Edit the event site",
+          "Send emails and notifications",
+          "Audit an event before launch",
+          "Report on results"
+        ],
         "websiteURL": "https://www.nunify.com",
+        "supportURL": "https://help.nunify.com/en/",
         "privacyPolicyURL": "https://www.nunify.com/legal/privacy",
         "termsOfServiceURL": "https://www.nunify.com/legal/terms",
         "defaultPrompt": [
@@ -31,6 +45,13 @@
         "brandColor": "#7436D9",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
+      },
+      "review": {
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments. It sets up ticket types and coupon codes inside the organiser's own Nunify account; attendees pay on the organiser's Nunify registration site, not in ChatGPT."
+      },
+      "publication": {
+        "release_notes": "Adds 15 skills to the Nunify app: event setup, agenda import, registration and ticketing, the event site, communications, polls and surveys, flows, exhibitors and sponsors, attendees and groups, app content, the Zuno assistant, white-label requirements, a pre-launch check and event reports. The connection and its tools are unchanged."
       }
     }
   }
