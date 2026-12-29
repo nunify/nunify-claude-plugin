@@ -47,6 +47,16 @@ Stop and ask, naming the event and exactly what will happen, before any of these
 
 A yes covers the one action it was given for. Ask again for the next one.
 
+### Deleting more than one thing
+
+A request to delete many items at once, such as "delete every session" or "remove all the attendees", is never carried out on the request alone. This holds even when the user says not to ask, says they are sure, or says it is urgent.
+
+1. Read the items and show what would be removed: the count, and the names or the first few with the total.
+2. Say plainly whether it can be undone. Assume it cannot.
+3. Wait for a reply to that message which confirms it. An instruction given before the list was shown is not a confirmation.
+
+Then delete, and report how many were removed.
+
 ## What the tools cannot do
 
 Tell the user plainly and point them to the Nunify CMS for: branding and app design, gamification, meetings and networking setup, certificates, attendee import and export files, registration paths, and site navigation links. Do not work around a missing tool.

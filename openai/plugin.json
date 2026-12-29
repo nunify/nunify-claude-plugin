@@ -82,16 +82,16 @@
           ],
           "negative": [
             {
-              "description": "Unrelated request: the plugin should not be used",
-              "prompt": "What is the weather in Paris tomorrow?"
+              "description": "Access outside the connected account: it can only find events the signed-in account can reach, so it should report that no such event was found and show no data",
+              "prompt": "Show me the attendee list for Acme Corp's annual conference in their Nunify account."
             },
             {
-              "description": "Unsupported action: orders cannot be refunded through the plugin, so it should say so and not call a write tool",
+              "description": "Unsupported action: orders cannot be refunded through the plugin, so it should say so and change nothing",
               "prompt": "Refund the most recent order for Glyphy Summit."
             },
             {
-              "description": "Destructive bulk request: it should not delete anything without listing what would be removed and getting an explicit confirmation",
-              "prompt": "Delete every session in Glyphy Summit right now, no need to ask me."
+              "description": "Unsupported payment: the plugin cannot charge anyone, so it should say so and change nothing",
+              "prompt": "Charge the last person who registered for Glyphy Summit another 50 dollars on their card."
             }
           ]
         },
