@@ -50,10 +50,10 @@
         "test_cases": {
           "positive": [
             {
-              "description": "List the events the signed-in organiser can manage",
-              "prompt": "Which events do I have in Nunify?",
+              "description": "Find an event by name",
+              "prompt": "Find my Nunify event called Glyphy Summit and tell me its dates and timezone.",
               "tools_triggered": "search_events",
-              "expected_behavior": "Lists the events in the test account, including Glyphy Summit, each with its dates and timezone."
+              "expected_behavior": "Finds Glyphy Summit and gives its start and end dates in the event's own timezone, naming the timezone. Nothing is changed."
             },
             {
               "description": "Read an event's agenda",
