@@ -20,6 +20,7 @@ Plan, build, check and report on Nunify events from Claude.
 | `/nunify:attendees-groups` | Adds and updates attendees, and builds static and dynamic groups. |
 | `/nunify:app-content` | Info pages, gallery albums and the groups shown in the people directory. |
 | `/nunify:zuno-assistant` | The event assistant's greeting, suggested prompts, tone and event information. |
+| `/nunify:whitelabel-requirements` | What to prepare for a white-label app, web address and mail domain: image sizes, text limits, DNS and accounts. |
 | `basics` skill | Loaded by Claude when needed: Nunify's vocabulary and the rules for using its tools safely. |
 | `prelaunch-auditor` agent | Runs the pre-launch checks with read-only tools. |
 | Confirmation hook | Asks before any action that deletes data or reaches attendees. |
